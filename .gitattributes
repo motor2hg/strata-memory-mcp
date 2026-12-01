@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve exact bytes of the original audited modules across git checkouts.
+/memory_mcp.py -text
+/memory_mcp_v030_rc1.py -text

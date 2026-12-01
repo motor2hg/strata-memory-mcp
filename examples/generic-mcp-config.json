@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "memory": {
+      "command": "C:/example/strata-memory-mcp/.venv/Scripts/python.exe",
+      "args": [
+        "C:/example/strata-memory-mcp/run_memory.py",
+        "--vault",
+        "C:/example/strata-memory-mcp/examples/vault"
+      ]
+    }
+  }
+}
